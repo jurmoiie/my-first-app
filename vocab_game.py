@@ -179,5 +179,5 @@ if st.session_state.get("is_ended", False):
 
 st.divider()
 
-st.write("นางกชณิชา สุระวัง เลขที่ 6 ม.4/4")
+st.write("นางสาวกชณิชา สุระวัง เลขที่ 6 ม.4/4")
 
